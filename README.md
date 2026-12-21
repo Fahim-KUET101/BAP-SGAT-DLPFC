@@ -31,5 +31,4 @@
 
 ## Repository Contents
 - `BAP_SGAT_Master_Verification.ipynb` — Self-contained pure-PyTorch Google Colab verification notebook
-- `EWU_MS_Thesis_BAP_SGAT.pdf` — Final 69-page East West University M.S. Thesis report
 - `EWU_MS_Thesis_BAP_SGAT_Overleaf.zip` — Complete LaTeX source code and high-DPI figures
