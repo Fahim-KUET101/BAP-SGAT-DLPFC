@@ -16,7 +16,7 @@
 
 ---
 
-## Key Verified Thesis Results
+## Key Verified Results
 
 | Experiment | Protocol / Benchmark | Key Finding |
 | :--- | :--- | :--- |
