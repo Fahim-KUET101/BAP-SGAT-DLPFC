@@ -2,12 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Fahim-KUET101/BAP-SGAT-DLPFC/blob/main/BAP_SGAT_Master_Verification.ipynb)
 
-**M.S. in Computer Science and Engineering Thesis — East West University, Dhaka**
 
-- **Author:** Fahim Ahmed Mondal (Student ID: `2023-2-96-015`)
-- **Thesis Supervisor:** Dr. Taskeed Jabid, Professor, Dept. of CSE, East West University
-- **Department Chairperson:** Dr. Maheen Islam, Professor & Chairperson, Dept. of CSE, East West University
-- **Dataset:** SpatialLIBD Human Brain DLPFC 10x Genomics Visium (Slices `151673`–`151676`; 14,243 spots; 33,538 raw genes; 7 cortical domains)
 
 ---
 
